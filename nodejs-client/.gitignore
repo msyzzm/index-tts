@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.wav
+gradio-api-spec.json
+*.log
+.DS_Store
+
